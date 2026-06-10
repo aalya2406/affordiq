@@ -1,0 +1,7 @@
+venv/
+hmda_illinois_2022.csv
+hmda_cleaned.csv
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
